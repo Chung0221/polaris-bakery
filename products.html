@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Polaris Bakery - Products</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,33 +23,64 @@
 
   <main>
     <h2>Our Products</h2>
-    <p>Freshly baked items made for daily visits, family meals, and small gatherings. No online checkout on this site; feel free to ask or pre-order via our contact page.</p>
+    <p>Freshly baked items made for daily visits, family meals, and small gatherings. No online checkout on this site; save items you like and ask or pre-order via our contact page.</p>
     <img src="bakery-bread.jpg" alt="Freshly baked bread at Polaris Bakery">
 
-    <section>
+    <section id="saved-items-section">
+      <h3>Your Saved List</h3>
+      <p id="saved-items-count">Saved items (0):</p>
+      <ul id="saved-items-list"></ul>
+
+      <div>
+        <button type="button" data-filter="All">All</button>
+        <button type="button" data-filter="Breads">Breads</button>
+        <button type="button" data-filter="Pastries">Pastries</button>
+        <button type="button" data-filter="Cakes">Cakes</button>
+      </div>
+    </section>
+
+    <section data-category="Breads">
       <h3>Breads</h3>
       <p>Price range: $6 - $10</p>
       <ul>
-        <li>Sourdough Loaf - Crisp crust and chewy inside for everyday toast and sandwiches.</li>
-        <li>Whole Grain Loaf - Hearty bread with mixed grains and seeds.</li>
+        <li>
+          Sourdough Loaf - Crisp crust and chewy inside for everyday toast and sandwiches.
+          <button type="button" data-product-id="sourdough">Save Item</button>
+        </li>
+        <li>
+          Whole Grain Loaf - Hearty bread with mixed grains and seeds.
+          <button type="button" data-product-id="whole-grain">Save Item</button>
+        </li>
       </ul>
     </section>
 
-    <section>
+    <section data-category="Pastries">
       <h3>Pastries</h3>
       <p>Price range: $4 - $6</p>
       <ul>
-        <li>Butter Croissant - Flaky layers, great for morning coffee or commuting.</li>
-        <li>Cinnamon Roll - Soft pastry with warm cinnamon sugar.</li>
+        <li>
+          Butter Croissant - Flaky layers, great for morning coffee or commuting.
+          <button type="button" data-product-id="croissant">Save Item</button>
+        </li>
+        <li>
+          Cinnamon Roll - Soft pastry with warm cinnamon sugar.
+          <button type="button" data-product-id="cinnamon-roll">Save Item</button>
+        </li>
       </ul>
     </section>
 
-    <section>
+    <section data-category="Cakes">
       <h3>Cakes</h3>
       <p>Price range: $28 - $45</p>
       <ul>
-        <li>Simple Layer Cake - Placeholder description for sponge and cream cake options.</li>
-        <li>Seasonal Fruit Cake - Baked in small batches; ask ahead for custom flavors.</li>
+        <li>
+          Simple Layer Cake - Placeholder description for sponge and cream cake options.
+          <button type="button" data-product-id="layer-cake">Save Item</button>
+        </li>
+        <li>
+          Seasonal Fruit Cake - Baked in small batches; ask ahead for custom flavors.
+          <button type="button" data-product-id="fruit-cake">Save Item</button>
+        </li>
       </ul>
     </section>
   </main>
